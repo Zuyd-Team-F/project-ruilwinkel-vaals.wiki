@@ -1,0 +1,10 @@
+Welkom op de GitHub Wikipagina van Team F (_B2C6 DevOps, 2020-2021_)!
+
+# Wiki-indeling
+Deze Wiki is ingedeeld in pagina's, elk met een ander doel. 
+De pagina's zijn onderverdeeld in catergoriën:
+* Werkafspraken
+* GitHub werkafspraken
+* GitHub '_How-to?_'
+
+## Navigatie:
