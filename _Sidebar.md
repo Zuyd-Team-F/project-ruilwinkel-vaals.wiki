@@ -11,7 +11,7 @@
 
 **GitHub 'How-to?'**
 * [Entity Framework (Database)](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Entity-Framework)
-* [Productieomgeving](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Productie-omgeving)
+* [Productieomgeving](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Productieomgeving)
     * [VPN](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/VPN)
     * [SSH](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/SSH)
 
