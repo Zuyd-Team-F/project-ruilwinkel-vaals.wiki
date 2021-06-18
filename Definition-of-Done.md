@@ -1,4 +1,3 @@
-# Definition of Done
 De "_Definition of Done_" is wanneer het team besluit, dat een taak volledig afgerond is. Zodra dit punt bereikt is, kan de taak op status '**Afgerond**' worden gezet. Hierna is de taak '_Done_'
 
 ### Wanneer is een taak klaar?
