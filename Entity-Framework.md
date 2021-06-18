@@ -1,6 +1,9 @@
 # Wat is een Entity Framework?
 Dit framework wordt gebruikt om functies aan te maken om de applicatie en de database makkelijker kunnen communiceren.
 
+***
+
+
 Working with the entity framework requires following a set procedure. The database is built up from migrations that are defined through the entity framework. To include a new table/object in the database, you'll have to do the following:
 
 ***1. Create an object class in the ./Data/Models/ folder***
