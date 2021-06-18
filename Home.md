@@ -6,5 +6,3 @@ De pagina's zijn onderverdeeld in catergoriën:
 * Werkafspraken
 * GitHub werkafspraken
 * GitHub '_How-to?_'
-
-## Navigatie:
