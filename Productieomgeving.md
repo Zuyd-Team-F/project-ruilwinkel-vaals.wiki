@@ -1,0 +1,7 @@
+Op Azure wordt een productieomgeving gehost onder een Virtuele Machine resource. Op deze VM wordt gebruik gemaakt van Docker, waarin de applicatie & database runt in containers. Om aanpassingen te maken binnen deze VM moeten enkele stappen gevolgd worden. Hierin zal uitgelegd worden wat gedaan moet worden zodat een beveiligde verbinding opgezet kan worden met de VM.
+
+Dit wordt onderverdeeld in ***3*** stappen. Namelijk:
+
+* [VPN](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/VPN)
+* [SSH](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/SSH)
+* [Verbinding]()
