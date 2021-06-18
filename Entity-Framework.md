@@ -1,4 +1,4 @@
-# Wat is een Entity Framework?
+## Wat is een Entity Framework?
 Dit framework wordt gebruikt om functies aan te maken om de applicatie en de database makkelijker kunnen communiceren.
 
 ***
