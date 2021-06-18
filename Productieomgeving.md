@@ -4,4 +4,4 @@ Dit wordt onderverdeeld in ***3*** stappen. Namelijk:
 
 * [VPN](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/VPN)
 * [SSH](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/SSH)
-* [Verbinding]()
+* [Verbinding](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Verbinding)
