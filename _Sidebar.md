@@ -6,6 +6,7 @@
 ***
 
 **GitHub werkafspraken**
+* [Hoe werk je aan tickets?](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Hoe-werk-je-aan-tickets%3F)
 
 ***
 
