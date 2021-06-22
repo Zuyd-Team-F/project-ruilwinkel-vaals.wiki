@@ -4,7 +4,13 @@ Dit framework wordt gebruikt om functies aan te maken om de applicatie en de dat
 ***
 
 
-Working with the entity framework requires following a set procedure. The database is built up from migrations that are defined through the entity framework. To include a new table/object in the database, you'll have to do the following:
+Working with the entity framework requires following a set procedure. The database is built up from migrations that are defined through the entity framework. Before starting, however, you'll need to install the entity framework core tooling. this can be done with pasting the following command in your CLI:
+
+```console
+dotnet tool install --global dotnet-ef
+```
+
+To include a new table/object in the database, you'll have to do the following:
 
 ***1. Create an object class in the ./Data/Models/ folder***
 * Be sure to be include the DataAnnotations library so that you can use decorators. These decorators help you define what type of row you want to build into that table
