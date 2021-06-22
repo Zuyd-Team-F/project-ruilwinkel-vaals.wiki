@@ -15,5 +15,5 @@
 * [Productieomgeving](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Productieomgeving)
     * [VPN](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/VPN)
     * [SSH](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/SSH)
-    * [Beheer](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer)
+    * [Verbinding](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Verbinding)
 
