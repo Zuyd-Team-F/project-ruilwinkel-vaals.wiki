@@ -1,8 +1,8 @@
-# Standaardisaties
-* Medewerker inherit rechten van User mits anders weergegeven
-* Admin inherit rechten van Medewerker en User mits anders weergegeven
+# Standardisations
+* Medewerker inherits page rights from User unless specified differently
+* Admin inherits page rights from Medewerker unless specified differently
 
-### Hoe worden rechten inherited?
+### How to code inherited page rights
 
 ```
 @if(User.IsInRole("User") || User.IsInRole("Medewerker") || User.IsInRole("Admin"))
