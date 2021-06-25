@@ -7,7 +7,7 @@
 
 # Inventaris
 * User
-
+    * Overzicht (Index.cshtml)
 * Medewerker
 
 * Admin
