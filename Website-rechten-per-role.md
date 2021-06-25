@@ -5,10 +5,13 @@
 
 # Navigation bar
 * User
-
+    * Home
+    * Inventaris
 * Medewerker
-
+    * Ruilen
+    * Registreren
 * Admin
+    * Gebruikers
 
 # Inventaris (Views>Products)
 * User
@@ -19,12 +22,16 @@
     * Bewerken (Edit.cshtml)
     * Verwijderen (Delete.cshtml)
 
-# Ruilen
+# Ruilen (Views>LoanedProducts)
 * User
+    * Geen toegang
 
 * Medewerker
-
+    * Create new (Create.cshtml)
+    * Verlengen (Edit.cshtml)
+    * Details (Details.cshtml)
 * Admin
+    * Verwijderen (Delete.cshtml)
 
 # Registreren
 * User
