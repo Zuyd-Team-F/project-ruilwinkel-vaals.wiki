@@ -22,4 +22,4 @@
 ***
 
 **Functionaliteiten**
-* [Website rechten per role](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Page-rights)
+* [Page rights](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Page-rights)
