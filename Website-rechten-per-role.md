@@ -1,4 +1,4 @@
-#Aantal standaardisaties
+# Standaardisaties
 * Medewerker inherit rechten van User mits anders weergegeven
 * Admin inherit rechten van Medewerker en User mits anders weergegeven
 
