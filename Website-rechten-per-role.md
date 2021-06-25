@@ -1,7 +1,7 @@
-* Navigation bar
+# Navigation bar
 
-* Inventaris
+# Inventaris
 
-* Ruilen
+# Ruilen
 
-* Registreren
+# Registreren
