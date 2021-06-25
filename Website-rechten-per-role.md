@@ -4,7 +4,7 @@
 
 ### Hoe worden rechten inherited?
 
-`
+```
 @if(User.IsInRole("User") || User.IsInRole("Medewerker") || User.IsInRole("Admin"))
 {
 <Insert Html>
@@ -17,7 +17,7 @@
 {
 <Insert Html>
 }
-`
+```
 
 # Navigation bar (Views>Shared>_Layout.cshtml)
 * User
