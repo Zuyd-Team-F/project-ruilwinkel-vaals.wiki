@@ -21,5 +21,5 @@
         * [Docker](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/DockerBeheer)
 ***
 
-**Functionaliteiten**
+**Functionalities**
 * [Page rights](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Page-rights)
