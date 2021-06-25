@@ -21,5 +21,5 @@
         * [Docker](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/DockerBeheer)
 ***
 
-**Roles documentatie**
+**Functionaliteiten**
 * [Website rechten per role](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Website-rechten-per-role)
