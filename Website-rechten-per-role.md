@@ -7,6 +7,8 @@
 * User
     * Home
     * Inventaris
+    * Profiel
+    * Uitloggen
 * Medewerker
     * Ruilen
     * Registreren
