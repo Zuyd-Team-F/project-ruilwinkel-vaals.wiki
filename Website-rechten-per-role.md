@@ -2,6 +2,22 @@
 * Medewerker inherit rechten van User mits anders weergegeven
 * Admin inherit rechten van Medewerker en User mits anders weergegeven
 
+### Hoe worden rechten inherited?
+
+`
+@if(User.IsInRole("User") || User.IsInRole("Medewerker") || User.IsInRole("Admin"))
+{
+<Insert Html>
+}
+@if(User.IsInRole("Medewerker") || User.IsInRole("Admin"))
+{
+<Insert Html>
+}
+@if(User.IsInRole("Admin"))
+{
+<Insert Html>
+}
+`
 
 # Navigation bar (Views>Shared>_Layout.cshtml)
 * User
