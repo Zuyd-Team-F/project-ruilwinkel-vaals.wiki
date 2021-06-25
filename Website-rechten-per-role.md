@@ -14,6 +14,7 @@
     * Registreren
 * Admin
     * Gebruikers
+    * Categories
 
 # Inventaris (Views>Products)
 * User
