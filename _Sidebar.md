@@ -19,4 +19,7 @@
     * [Beheer](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer)
         * [Database](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/DatabaseBeheer)
         * [Docker](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/DockerBeheer)
+***
 
+**Roles documentatie**
+* [Website rechten per role](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Website-rechten-per-role)
