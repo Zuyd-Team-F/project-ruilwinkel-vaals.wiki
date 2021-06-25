@@ -3,7 +3,7 @@
 * Admin inherit rechten van Medewerker en User mits anders weergegeven
 
 
-# Navigation bar
+# Navigation bar (Views>Shared>_Layout.cshtml)
 * User
     * Home
     * Inventaris
