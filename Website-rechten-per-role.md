@@ -10,7 +10,7 @@
 
 * Admin
 
-# Inventaris (Views>Product)
+# Inventaris (Views>Products)
 * User
     * Overzicht (Index.cshtml)
     * Details (Details.cshtml)
