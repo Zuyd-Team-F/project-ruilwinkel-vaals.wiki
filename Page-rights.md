@@ -3,7 +3,7 @@
 * Admin inherits page rights from Medewerker unless specified differently
 
 ### How to code inherited page rights
-
+Add this to the corresponding .cshtml file
 ```
 @if(User.IsInRole("User") || User.IsInRole("Medewerker") || User.IsInRole("Admin"))
 {
