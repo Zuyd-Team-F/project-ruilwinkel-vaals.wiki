@@ -54,7 +54,8 @@ Add this to the corresponding .cshtml file
 
 # Registreren
 * User
-
+    * Geen toegang
 * Medewerker
-
+    * Alle rechten
 * Admin
+    * Alle rechten
