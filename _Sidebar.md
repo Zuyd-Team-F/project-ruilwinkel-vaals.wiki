@@ -23,3 +23,4 @@
 
 **Functionalities**
 * [Page rights](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Page-rights)
+* [CI/CD pipeline](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/CI-CD-Pipeline)
