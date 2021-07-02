@@ -7,6 +7,6 @@ De productie omgeving bevat verschillende items. Deze items zijn als volgt:
 
 Deze items worden uitgevoerd in docker containers. In de volgende secties kan gezien worden hoe elk bereikt kan worden om vervolgens ingezien te worden.
 
-* [Docker Instanties](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/Docker-Instanties)
-* [Database](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/Database)
-* [Monitor Dashboard](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/Monitor-Dashboard)
+* [Docker Instanties](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Docker-Instanties)
+* [Database](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Database)
+* [Monitor Dashboard](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Monitor-Dashboard)
