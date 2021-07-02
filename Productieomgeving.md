@@ -6,4 +6,5 @@ De stappen zijn onderverdeeld in ***3*** punten. Namelijk:
 
 * [VPN](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/VPN)
 * [SSH](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/SSH)
-* [Verbinding](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Verbinding)
+
+Vervolgens zal nog een sectie volgen over het algemene beheer op de productie omgeving.
