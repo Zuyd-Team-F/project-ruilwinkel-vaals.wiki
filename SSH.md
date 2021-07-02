@@ -12,7 +12,7 @@ Wanneer je zeker weet dat je SSH kan gebruiken en verbonden bent d.m.v. de VPN, 
 
 Navigeer naar de root van jouw gebruiker in de file explorer. Als het goed is, zou hierin ook een map moeten staan genaamd '*.ssh*'. Waneer dit niet zo is, moet je het handmatig aanmaken. Sleep vervolgens alle file contents van de .ssh folder van de secured files in de .ssh folder van de gebruiker.
 
-![user-root](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/blob/development/wiki-files/user-root.PNG)
+![user-root](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/blob/development/wiki-files/user-root.png)
 
 Vervolgens kun je nu via CMD (VSCode heeft hier overigens ook een [plugin](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) voor ) verbinding via SSH maken d.m.v. het volgende commando:
 
