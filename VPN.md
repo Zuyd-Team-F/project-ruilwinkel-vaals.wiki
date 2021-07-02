@@ -4,7 +4,7 @@ Voor de verbinding is het benodigd om de OpenVPN Connect client te installeren o
 
 Het importeren van dit configuratie bestand is simpel. Als OpenVPN Connect correct geinstalleerd staat op jouw pc kun je het configuratie bestand gewoon openen, waarmee het volgende getoond wordt:
 
-![ovpn-config](image url)
+![ovpn-config](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/blob/development/wiki-files/ovpn-config.PNG)
 
 Druk op 'OK', geef een naam aan de verbinding en de configuratie zal onder een profiel opgeslagen worden in de client. Door middel van de toggle kun je nu verbinding maken met de productie omgeving! Het virtuele netwerk infrastructuur is opgesteld als volgt:
 
