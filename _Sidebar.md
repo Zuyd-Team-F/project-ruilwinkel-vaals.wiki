@@ -16,8 +16,9 @@
     * [VPN](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/VPN)
     * [SSH](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/SSH)
     * [Beheer](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer)
+        * [Docker Instanties](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/DockerBeheer)
         * [Database](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/DatabaseBeheer)
-        * [Docker](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/DockerBeheer)
+        * [Monitor Dashboard](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/wiki/Beheer/MonitorDashboard)
 ***
 
 **Functionalities**
