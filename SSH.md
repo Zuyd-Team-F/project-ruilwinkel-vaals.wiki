@@ -2,7 +2,7 @@ SSH wordt gebruikt om direct de filestructuur van de productie VM in te kunnen z
 
 Het gebruik van SSH is simpel. Echter, kan het zijn dat jouw windows PC niet automatisch de feature aan heeft staan. Dit kan gemakkelijk getest worden door CMD te openen en het commando 'ssh' in te voeren:
 
-![cmd-ssh](image url)
+![cmd-ssh](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/blob/development/wiki-files/cmd-ssh.PNG)
 
 Als het bruikbaar is, zie je het berricht in de bovenstaande image. Wanneer dit niet het geval is, raad ik aan om deze [guide](https://www.howtogeek.com/336775/how-to-enable-and-use-windows-10s-built-in-ssh-commands/) voor windows 10 gebruikers te volgen.
 
@@ -12,7 +12,7 @@ Wanneer je zeker weet dat je SSH kan gebruiken en verbonden bent d.m.v. de VPN, 
 
 Navigeer naar de root van jouw gebruiker in de file explorer. Als het goed is, zou hierin ook een map moeten staan genaamd '*.ssh*'. Waneer dit niet zo is, moet je het handmatig aanmaken. Sleep vervolgens alle file contents van de .ssh folder van de secured files in de .ssh folder van de gebruiker.
 
-![user-root](image url)
+![user-root](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/blob/development/wiki-files/user-root.PNG)
 
 Vervolgens kun je nu via CMD (VSCode heeft hier overigens ook een [plugin](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) voor ) verbinding via SSH maken d.m.v. het volgende commando:
 
