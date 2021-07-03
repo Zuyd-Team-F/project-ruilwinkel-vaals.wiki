@@ -4,4 +4,4 @@ Wanneer je verbonden bent d.m.v. de VPN, kun je PhPMyAdmin bereiken via [http://
 
 Hierin staan alle objecten van de modellen die de webapplicatie gebruikt. Het snel toevoegen van eventueel nieuwe categorieën, rollen, producten etc. zou hierin kunnen gebeuren. Daarnaast biedt het ook een goed overzicht van wat er nou allemaal precies in de database staat.
 
-![database](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/tree/development/wiki-files/database.PNG)
+![database](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/blob/development/wiki-files/database.PNG)
