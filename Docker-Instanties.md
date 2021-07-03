@@ -4,4 +4,4 @@ Om beheer gemakkelijker te maken is gekozen om portainer te draaien op de produc
 
 Het beheer/overzicht van deze containers kan bereikt worden - mits je verbonden bent via de VPN - via [http://10.8.0.1:9000/](http://10.8.0.1:9000/). Vervolgens zal vereist van je worden om in te loggen. Deze gegevens zijn terug te vinden in de readme van de [secured files](https://github.com/Zuyd-Team-F/secured-files).
 
-![portainer](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/tree/development/wiki-files/portainer.PNG)
+![portainer](https://github.com/Zuyd-Team-F/project-ruilwinkel-vaals/blob/development/wiki-files/portainer.PNG)
